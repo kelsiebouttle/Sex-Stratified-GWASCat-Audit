@@ -1,5 +1,5 @@
-**Sex-stratified GWAS in the GWAS Catalog
-**
+**Sex-stratified GWAS in the GWAS Catalog**
+
 R code for the GWAS Catalog analysis in Bouttle, Ingold, Glubb and O'Mara, Sex is more than a covariate in human genetics. For each publication year from 2016 to 2026, it counts the GWAS publications that report female- and male-specific analyses of the same trait, and those that deposited female- and male-specific summary statistics in the GWAS Catalog.
 
 **Data**
